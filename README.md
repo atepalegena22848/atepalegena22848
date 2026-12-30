@@ -1,4 +1,4 @@
-# atepalegend22848
+# WizardLinux
 ## 💻 Programming Languages
 
 <p align="left">

@@ -1,4 +1,6 @@
 # atepalegena22848
+Hi! I'm a 14-year-old student passionate about Cybersecurity and Ethical Hacking.
+
 ## 💻 Programming Languages
 
 <p align="left">

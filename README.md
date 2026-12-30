@@ -2,7 +2,7 @@
 ## 💻 Programming Languages
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,go,cpp,c,rust,bash,js,ts&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=python,go,cpp,bash&theme=dark" />
 </p>
 
 ## 🐧 Operating Systems

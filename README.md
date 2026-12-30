@@ -23,6 +23,16 @@
   <img src="https://img.shields.io/badge/TCPdump-005571?style=for-the-badge" />
 </p>
 
+<p align="left">
+  <img src="https://img.shields.io/badge/Shodan-CC0000?style=for-the-badge&logo=shodan&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQLmap-222222?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/ffuf-333333?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Gobuster-222222?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Feroxbuster-444444?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Nikto-333333?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Nuclei-222222?style=for-the-badge"/>
+</p>
+
 ## 🛠️ Development Tools
 
 <p align="left">

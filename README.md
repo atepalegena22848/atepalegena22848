@@ -38,5 +38,5 @@ Hi! I'm a 14-year-old student passionate about Cybersecurity and Ethical Hacking
 ## 🛠️ Development Tools
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,docker,neovim&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=git,github,neovim&theme=dark" />
 </p>
